@@ -17,11 +17,27 @@
 
 ## About me
 
-I study **Business Information Systems** and gain hands-on experience as an **IT working student**. I build practical internal tools that make IT processes easier to understand and use, especially in access governance, employee onboarding and service-desk workflows.
+I study **Business Information Systems** and gain hands-on experience as an **IT working student**. I build practical internal tools that make IT processes easier to understand and use, especially in access governance, employee onboarding and service-desk workflows. My current learning focus is SAP application development with ABAP Cloud, RAP, CDS and SAP Fiori.
 
 My portfolio focuses on independently rewritten, portable demonstrations of real-world product ideas. Each public project uses fictional data and excludes employer source code, production credentials, internal links and confidential records.
 
 ## Featured work
+
+### [SAP ITAM Workspace — Interactive demo](https://altan-y.github.io/sap-itam-demo/)
+
+<a href="https://altan-y.github.io/sap-itam-demo/">
+  <img src="assets/itam-overview.jpg" alt="SAP ITAM Workspace fleet operations dashboard" width="100%">
+</a>
+
+A personal, AI-assisted SAP learning project for IT asset lifecycle management, employee assignments and compliance assessments.
+
+`ABAP Cloud` · `SAP RAP` · `CDS` · `OData V4` · `SAPUI5` · `Fiori elements`
+
+- Managed RAP business objects, draft handling and business validations;
+- device assignment, return and retirement workflows;
+- compliance scoring, dashboard and automated tests.
+
+**[Try the live demo](https://altan-y.github.io/sap-itam-demo/)** — synthetic data only; the browser demo simulates the service and does not execute ABAP or connect to a real SAP system. Source code is private.
 
 <table>
 <tr>
@@ -44,7 +60,7 @@ A permission-aware access-governance dashboard for exploring groups, job roles, 
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Altan-Y/interactive-employee-onboarding">
-  <img src="https://raw.githubusercontent.com/Altan-Y/interactive-employee-onboarding/main/screenshots/onboarding-gallery.webp" alt="Interactive Employee Onboarding product gallery" width="100%">
+  <img src="https://raw.githubusercontent.com/Altan-Y/interactive-employee-onboarding/main/screenshots/live/device-selection.webp" alt="Interactive Employee Onboarding product gallery" width="100%">
 </a>
 
 ### [Interactive Employee Onboarding](https://github.com/Altan-Y/interactive-employee-onboarding)
@@ -86,12 +102,14 @@ A requester asset lookup for the ticket sidebar, presented through an original-s
 | Area | Technologies and tools |
 |---|---|
 | **Application development** | PHP, JavaScript, HTML, CSS, SQL, Java |
+| **SAP (learning and personal projects)** | ABAP Cloud, RAP, CDS, ABAP Dictionary, OData V4, SAPUI5, Fiori elements |
 | **Platforms** | WordPress, Freshworks / Freshservice, SharePoint, Microsoft 365, Microsoft Intune |
 | **Identity and data** | Active Directory, LDAPS, MySQL-compatible databases, SQLite |
 | **Engineering workflow** | GitLab, GitHub, VS Code, Docker, GitHub Actions |
 
 ## Current focus
 
+- deepening SAP and ABAP skills through practical projects and SAP Learning courses;
 - designing clean and portable versions of enterprise-style tools;
 - improving backend architecture, SQL and secure authentication patterns;
 - connecting technical implementation with understandable business value;
@@ -100,5 +118,5 @@ A requester asset lookup for the ticket sidebar, presented through an original-s
 > **Portfolio standard:** Public demos are independently rewritten, use synthetic data and do not contain proprietary employer code, production data, internal URLs or credentials. AI-assisted development may support prototyping, while code, security boundaries and technical claims are reviewed manually.
 
 <p align="center">
-  <strong>Open to connecting about working-student opportunities, internal tools and product-oriented software development.</strong>
+  <strong>Open to connecting about working-student opportunities in SAP and IT consulting, internal tools and product-oriented software development.</strong>
 </p>
